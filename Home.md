@@ -10,14 +10,24 @@ This application uses ".cowsay.exe" as execution alias on Windows 10 PCs.
 
 ![example #1](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example1.png)
 
-And using the parameter -f followed by tux, one can replace the cow with other beings, such as Tux, the Linux mascot,
-and -o use bubble thoughts.
+And using the parameter **-f** followed by tux, one can replace the cow with other beings, such as Tux, the Linux mascot,
+and **-o** use bubble thoughts.
 
 `
 .cowsay "You have Egyptian flu: you're going to be a mummy." -f tux -o
 `
 
 ![example #2](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example2.png)
+
+Put some text onto Windows clipboard
+`echo text from clipboard | clip.exe
+`
+
+
+then use **-paste** switch to create use what is on Windows clipboard
+`
+ .cowsay -paste
+`
 
 ![example #3](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example3.png)
 

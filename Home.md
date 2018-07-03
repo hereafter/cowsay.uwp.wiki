@@ -19,13 +19,14 @@ and **-o** use bubble thoughts.
 
 ![example #2](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example2.png)
 
-Put some text onto Windows clipboard
+Put some text onto Windows clipboard.
+
+
 `echo text from clipboard | clip.exe
 `
-
-
 then use **-paste** switch to create use what is on Windows clipboard
 `
+
  .cowsay -paste
 `
 

@@ -3,7 +3,7 @@ See inspiration here: [Cowsay Wiki](https://en.wikipedia.org/wiki/Cowsay)
 This application uses ".cowsay.exe" as execution alias on Windows 10 PCs.
 
 # Command line 
-## Basic
+### Basic
 `
 .cowsay "You are only young once, but you can stay immature indefinitely."
 `

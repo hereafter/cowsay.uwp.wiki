@@ -2,7 +2,9 @@ See inspiration here: [Cowsay Wiki](https://en.wikipedia.org/wiki/Cowsay)
 
 This application uses ".cowsay.exe" as execution alias on Windows 10 PCs.
 
-# Command line 
+For all parameters please read 
+
+# Command Samples 
 
 `
 .cowsay "You are only young once, but you can stay immature indefinitely."

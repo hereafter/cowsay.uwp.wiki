@@ -6,15 +6,4 @@ See inspiration here: [Cowsay Wiki](https://en.wikipedia.org/wiki/Cowsay)
 .cowsay "You are only young once, but you can stay immature indefinitely."
 `
 
-``
- _______________________________________ 
-/ You are only young once, but you can  \
-\ stay immature indefinitely.           /
- --------------------------------------- 
-        \   ^__^
-         \  (oo)\_______
-            (__)\       )\/\
-                ||----w |
-                ||     ||
-
-``
+![sample output #1](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example1.png)

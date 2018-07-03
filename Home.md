@@ -2,7 +2,7 @@ See inspiration here: [Cowsay Wiki](https://en.wikipedia.org/wiki/Cowsay)
 
 This application uses ".cowsay.exe" as execution alias on Windows 10 PCs.
 
-For all parameters please read 
+For all parameters please read [Command Parameters](https://github.com/hereafter/cowsay.uwp/wiki/Command-Parameters)
 
 # Command Samples 
 

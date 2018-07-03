@@ -4,6 +4,10 @@ This application uses "**.cowsay.exe**" as execution alias on Windows 10 PCs.
 
 For all parameters please read [Command Parameters](https://github.com/hereafter/cowsay.uwp/wiki/Command-Parameters)
 
+# Windows 10 UI
+
+![GUI](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/overview.png)
+
 # Command Samples 
 
 `

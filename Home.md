@@ -36,5 +36,11 @@ then use **-paste** switch to create use what is on Windows clipboard
 ![example #3](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example3.png)
 
 
+if you want the ascii art to be copied back to Windows clipboard,
+use switch -copy
+
+`.cowsay "hello" -copy
+`
+
 ![example #4](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example4.png)
 

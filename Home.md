@@ -41,6 +41,9 @@ use switch -copy
 
 `.cowsay "hello" -copy
 `
+no windows will display the output, instead paste the output into a text editor
+to see.
+
 
 ![example #4](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example4.png)
 

@@ -3,9 +3,18 @@ See inspiration here: [Cowsay Wiki](https://en.wikipedia.org/wiki/Cowsay)
 This application uses ".cowsay.exe" as execution alias on Windows 10 PCs.
 
 # Command line 
-### Basic
+
 `
 .cowsay "You are only young once, but you can stay immature indefinitely."
 `
 
 ![example #1](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example1.png)
+
+And using the parameter -f followed by tux, one can replace the cow with other beings, such as Tux, the Linux mascot,
+and -o use bubble thoughts.
+
+`
+.cowsay "You have Egyptian flu: you're going to be a mummy." -f tux -o
+`
+
+![example #2](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example2.png)

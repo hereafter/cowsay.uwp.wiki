@@ -30,7 +30,7 @@ then use **-paste** switch to create use what is on Windows clipboard
 
 
 `
- .cowsay -paste
+ .cowsay -paste -f milk
 `
 
 ![example #3](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example3.png)

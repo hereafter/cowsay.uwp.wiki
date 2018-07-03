@@ -41,8 +41,9 @@ then use **-paste** switch to create use what is on Windows clipboard
 if you want the ascii art to be copied back to Windows clipboard,
 use switch -copy
 
-`.cowsay "hello" -copy
-`
+`.cowsay "hello" -copy -y`
+
+
 no windows will display the output, instead paste the output into a text editor
 to see.
 

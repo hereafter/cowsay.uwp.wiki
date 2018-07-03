@@ -18,3 +18,8 @@ and -o use bubble thoughts.
 `
 
 ![example #2](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example2.png)
+
+![example #3](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example3.png)
+
+![example #4](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example4.png)
+

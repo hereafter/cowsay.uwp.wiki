@@ -24,13 +24,17 @@ Put some text onto Windows clipboard.
 
 `echo text from clipboard | clip.exe
 `
-then use **-paste** switch to create use what is on Windows clipboard
-`
 
+
+then use **-paste** switch to create use what is on Windows clipboard
+
+
+`
  .cowsay -paste
 `
 
 ![example #3](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example3.png)
+
 
 ![example #4](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example4.png)
 

@@ -4,14 +4,13 @@ This application uses "**.cowsay.exe**" as execution alias on Windows 10 PCs.
 
 For all parameters please read [Command Parameters](https://github.com/hereafter/cowsay.uwp/wiki/Command-Parameters)
 
-# Windows 10 UI
+# Windows 10 GUI
 
 ![GUI](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/overview.png)
 
-# Command Samples 
+# Command Examples 
 
-`
-.cowsay "You are only young once, but you can stay immature indefinitely."
+`.cowsay "You are only young once, but you can stay immature indefinitely."
 `
 
 ![example #1](https://github.com/hereafter/cowsay.uwp/blob/wiki/images/example1.png)

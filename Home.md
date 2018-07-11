@@ -1,3 +1,7 @@
+Get the app from Windows Store:
+
+[.Cowsay](https://www.microsoft.com/en-us/p/cowsay/9n624mcdj0cv)
+
 See inspiration here: [Cowsay Wiki](https://en.wikipedia.org/wiki/Cowsay)
 
 This application uses "**.cowsay.exe**" as execution alias on Windows 10 PCs.
